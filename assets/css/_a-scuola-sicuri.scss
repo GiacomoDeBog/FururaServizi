@@ -1,0 +1,91 @@
+/* ─── A SCUOLA SICURI PAGE ─── */
+
+/* Cards griglia 4 colonne (override della homepage che ha 3) */
+.a-scuola-sicuri .cards-grid {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+/* Service card con label testuale (variante a-scuola-sicuri) */
+.a-scuola-sicuri .service-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    padding: 0;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: center;
+    aspect-ratio: auto;
+    perspective: none;
+    cursor: default;
+
+    svg {
+        width: 40px;
+        height: 40px;
+        margin: 28px 20px 12px;
+    }
+
+    .service-card-label {
+        font-family: var(--font-display);
+        font-size: 1.5rem;
+        font-weight: 400;
+        color: var(--dark);
+        text-align: center;
+        line-height: 1.15;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        padding: 0 20px 10px;
+    }
+
+    p {
+        padding: 0px 20px 20px 20px;
+        font-size: 0.82rem;
+        color: #555;
+        line-height: 1.6;
+        width: 100%;
+        margin: 0;
+        box-sizing: border-box;
+    }
+}
+
+/* Slider banner senza immagine: colonna singola centrata */
+.slider-banner--single {
+    display: flex;
+    justify-content: space-around;
+
+    .slider-single-right {
+        display: flex;
+        align-items: center;
+
+        .slide-number {
+            font-size: 164px;
+
+        }
+
+    }
+
+    .btn-slider--single {
+        font-family: var(--font-display);
+        font-size: 36px;
+        display: inline-block;
+        border: 2px solid #fff;
+        color: #fff;
+        padding: 0 28px;
+        text-decoration: none;
+        margin-top: 20px;
+        transition: background 0.2s, color 0.2s;
+
+        &:hover {
+            background: #fff;
+            color: var(--dark);
+        }
+
+    }
+
+    .text-slide-single {
+        display: flex;
+        flex-direction: column;
+
+    }
+
+
+}

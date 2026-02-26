@@ -1,0 +1,195 @@
+/* ─── NAVBAR ─── */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0px 0px 0px;
+    height: 64px;
+}
+
+nav::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100vw;
+    height: 100%;
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    mask-image: linear-gradient(to bottom,
+            black 60%,
+            transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom,
+            black 60%,
+            transparent 100%);
+    z-index: -1;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--black);
+    text-decoration: none;
+}
+
+.logo-icon {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-display);
+    font-weight: 900;
+    font-size: 1.2rem;
+    color: var(--black);
+    letter-spacing: 0;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--dark);
+    text-decoration: none;
+    transition: color .2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--teal);
+}
+
+.nav-cta {
+    font-family: var(--font-display) !important;
+    font-size: 24px !important;
+    line-height: 44.7px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.08em !important;
+    border: 2px solid var(--teal) !important;
+    color: var(--teal) !important;
+    padding: 8px 16px !important;
+    transition: background .2s, color .2s !important;
+}
+
+.nav-cta:hover {
+    background: var(--teal) !important;
+    color: #fff !important;
+}
+
+/* ─── HAMBURGER (mobile only) ─── */
+.nav-hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    z-index: 200;
+    width: 32px;
+    height: 32px;
+}
+
+.nav-hamburger svg {
+    width: 24px;
+    height: 24px;
+    stroke: var(--dark);
+    transition: opacity 0.2s;
+}
+
+.nav-hamburger .icon-close {
+    display: none;
+}
+
+.nav-hamburger.open .icon-menu {
+    display: none;
+}
+
+.nav-hamburger.open .icon-close {
+    display: block;
+}
+
+/* ─── MOBILE NAV OVERLAY ─── */
+.nav-mobile-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: #fff;
+    z-index: 150;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+}
+
+.nav-mobile-overlay.open {
+    display: flex;
+}
+
+.nav-mobile-overlay a {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--dark);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.nav-mobile-overlay a:hover,
+.nav-mobile-overlay a.active {
+    color: var(--teal);
+}
+
+.nav-mobile-overlay .nav-cta {
+    border: 2px solid var(--teal) !important;
+    color: var(--teal) !important;
+    padding: 8px 24px !important;
+    font-size: 1.8rem !important;
+}
+
+.nav-overlay-close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-overlay-close svg {
+    width: 24px;
+    height: 24px;
+    stroke: var(--dark);
+}

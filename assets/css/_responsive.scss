@@ -1,0 +1,353 @@
+/* ─── RESPONSIVE ─── */
+
+/* Tablet (901px - 1200px) */
+@media (min-width: 901px) and (max-width: 1200px) {
+    .all-services .service-card-small,
+    .courses-section .course-card {
+        min-width: calc((100% - 48px) / 3);
+    }
+
+    .value-props .value-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Nav links più piccoli su tablet */
+    .nav-links {
+        gap: 20px;
+    }
+
+    .nav-links a {
+        font-size: 1rem;
+    }
+
+    .nav-cta {
+        font-size: 1rem !important;
+        line-height: 1.2 !important;
+        padding: 6px 12px !important;
+    }
+}
+
+/* Mobile (max-width: 900px) */
+@media (max-width: 900px) {
+    body {
+        margin: 0;
+    }
+
+    /* Navigation */
+    nav {
+        padding: 0 20px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-hamburger {
+        display: flex;
+    }
+
+    .logo-icon img {
+        width: 36px;
+        height: 36px;
+    }
+
+    /* Hero */
+    .hero {
+        margin-top: -64px;
+        width: 100vw;
+        margin-left: 0;
+    }
+
+    .hero-content {
+        padding: 0 24px 40px;
+    }
+
+    /* General sections */
+    .intro,
+    .cards-row,
+    .reviews-section,
+    .services-section {
+        padding: 48px 20px;
+    }
+
+    /* Cards */
+    .cards-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        max-width: 360px;
+    }
+
+    .service-card {
+        aspect-ratio: auto;
+        min-height: 120px;
+    }
+
+    .card-back {
+        gap: 6px;
+        padding: 16px 14px;
+
+        h4 {
+            font-size: 0.85rem;
+        }
+
+        p {
+            font-size: 0.72rem;
+        }
+    }
+
+    .reviews-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .reviews-carousel .carousel-btn {
+        display: none;
+    }
+
+    /* Service detail */
+    .service-detail {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 60px 20px;
+
+        &.inverted {
+            .service-text {
+                order: 1;
+            }
+
+            .service-icon-large {
+                order: 2;
+            }
+        }
+
+        .service-text {
+            max-width: 100%;
+        }
+
+        .service-icon-large svg {
+            width: 120px;
+            height: 120px;
+        }
+    }
+
+    /* All services carousel */
+    .all-services {
+        padding: 60px 20px 80px;
+
+        .carousel-nav {
+            display: none;
+        }
+
+        .services-track {
+            gap: 16px;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+
+            &::-webkit-scrollbar {
+                display: none;
+            }
+        }
+
+        .service-card-small {
+            min-width: calc(100% - 40px);
+            scroll-snap-align: center;
+        }
+    }
+
+    /* Courses carousel */
+    .courses-section {
+        padding: 60px 20px 80px;
+
+        .carousel-nav {
+            display: none;
+        }
+
+        .courses-track {
+            gap: 16px;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+
+            &::-webkit-scrollbar {
+                display: none;
+            }
+        }
+
+        .course-card {
+            min-width: calc(100% - 40px);
+            scroll-snap-align: center;
+        }
+    }
+
+    /* Why exist section */
+    .why-exist {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 60px 20px;
+
+        .why-exist-content {
+            max-width: 100%;
+        }
+    }
+
+    /* Value props */
+    .value-props {
+        padding: 24px 20px 60px;
+
+        .value-grid {
+            grid-template-columns: 1fr;
+            gap: 16px;
+        }
+    }
+
+    /* Contact split */
+    .contact-split {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-left {
+        padding: 40px 24px;
+    }
+
+    .contact-right {
+        padding: 32px 24px;
+    }
+
+    /* Contact form */
+    .contact-form {
+        max-width: 100%;
+    }
+
+    /* Contact page (contatti.html) */
+    .contact-wrap {
+        height: auto;
+        min-height: 100vh;
+        overflow: visible;
+    }
+
+    .contact-page {
+        flex-direction: column;
+        gap: 40px;
+        padding: 48px 20px;
+        flex: none;
+    }
+
+    .contact-icon-text {
+        font-size: 1.2rem;
+    }
+
+    .contact-icon-box {
+        width: 52px;
+        height: 52px;
+        flex-shrink: 0;
+
+        svg {
+            width: 36px;
+            height: 36px;
+        }
+    }
+
+    /* Slider banner */
+    .slider-banner {
+        grid-template-columns: 1fr;
+        padding: 40px 24px;
+    }
+
+    .slider-banner--single {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 48px 24px;
+        gap: 24px;
+
+        .slider-single-right {
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+
+            .slide-number {
+                font-size: 80px;
+            }
+        }
+
+        .btn-slider--single {
+            font-size: 24px;
+        }
+    }
+
+    .slide-number {
+        font-size: 4rem;
+    }
+
+    .slider-nav.left {
+        left: 8px;
+    }
+
+    .slider-nav.right {
+        right: 8px;
+    }
+
+    /* Footer */
+    .footer-brand {
+        width: 100vw;
+        margin-left: 0;
+    }
+
+    .footer-wordmark {
+        font-size: clamp(2.5rem, 15vw, 15vw);
+        padding: 16px 0 8px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+        padding: 12px 20px;
+    }
+
+    .services-icons {
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+    }
+
+    /* Calendar */
+    .calendar-section {
+        padding: 60px 20px 80px;
+    }
+
+    .faq-section {
+        padding: 60px 20px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    /* A Scuola Sicuri */
+    .a-scuola-sicuri .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Singolo Servizio */
+    .service-intro {
+        grid-template-columns: 1fr;
+        padding: 60px 20px;
+        gap: 32px;
+    }
+
+    .service-intro-icon {
+        display: none;
+    }
+
+    .service-includes {
+        padding: 60px 20px;
+    }
+
+    .includes-grid {
+        grid-template-columns: 1fr;
+    }
+}

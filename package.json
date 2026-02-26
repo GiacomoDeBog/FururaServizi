@@ -1,0 +1,15 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio website with WebP image optimization",
+  "main": "convert-to-webp.js",
+  "scripts": {
+    "convert": "node convert-to-webp.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "sharp": "^0.33.3"
+  }
+}

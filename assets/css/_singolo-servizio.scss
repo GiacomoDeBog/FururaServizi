@@ -1,0 +1,107 @@
+/* ─── SINGOLO SERVIZIO PAGE ─── */
+
+/* ─── INTRO SERVIZIO ─── */
+.service-intro {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 64px;
+    padding: 80px 48px;
+}
+
+.service-intro-content {
+    max-width: 580px;
+
+    p {
+        font-size: 1.1rem;
+        color: #444;
+        line-height: 1.8;
+
+        a {
+            color: var(--teal);
+            text-decoration: none;
+            font-weight: 600;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+}
+
+.service-intro-icon {
+
+
+    svg {
+        width: 220px;
+        height: 220px;
+        fill: var(--dark);
+    }
+}
+
+/* ─── COSA INCLUDE ─── */
+.service-includes {
+    padding: 80px 48px;
+
+    .section-title {
+        margin-bottom: 48px;
+    }
+}
+
+.includes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    border-top: 1px solid var(--border);
+    border-left: 1px solid var(--border);
+}
+
+.include-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 36px 28px;
+    border-right: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    transition: background 0.2s;
+
+    &:hover {
+        background: var(--teal-light);
+    }
+}
+
+.include-icon {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    svg {
+        width: 28px;
+        height: 28px;
+    }
+}
+
+.include-text {
+    h4 {
+        font-family: var(--font-display);
+        font-size: 1.2rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        color: var(--dark);
+        letter-spacing: 0.04em;
+        margin-bottom: 8px;
+        line-height: 1.1;
+    }
+
+    p {
+        font-size: 0.85rem;
+        color: #666;
+        line-height: 1.65;
+    }
+}
+
+/* Form/select styles in _components.scss */
+

@@ -1,0 +1,316 @@
+/* ─── INTRO SECTION ─── */
+.intro {
+    padding: 64px 48px;
+    text-align: center;
+}
+
+.intro p {
+    font-size: 1.05rem;
+    max-width: 680px;
+    margin: 0 auto;
+    line-height: 1.75;
+    color: #333;
+}
+
+.intro a {
+    color: var(--teal);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.intro a:hover {
+    text-decoration: underline;
+}
+
+/* ─── STATS STRIP ─── */
+.stats-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 32px;
+    text-align: center;
+    border-right: 1px solid var(--border);
+
+    &:last-child {
+        border-right: none;
+    }
+}
+
+.stat-number {
+    font-family: var(--font-display);
+    font-size: 4.5rem;
+    color: var(--teal);
+    line-height: 1;
+    display: block;
+}
+
+.stat-label {
+    font-size: 0.78rem;
+    color: var(--mid-grey);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-top: 8px;
+    display: block;
+}
+
+/* ─── SERVICE CARDS ROW ─── */
+.cards-row {
+    padding: 48px 48px 72px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.service-card {
+    border: 2px solid var(--teal);
+    aspect-ratio: 1 / 0.65;
+    cursor: pointer;
+    perspective: 800px;
+}
+
+.card-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+.service-card:hover .card-inner {
+    transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+.card-front {
+    background: transparent;
+}
+
+.card-front svg {
+    width: 56px;
+    height: 56px;
+    fill: var(--dark);
+}
+
+.card-back {
+    background: var(--teal);
+    transform: rotateY(180deg);
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px 18px;
+    text-align: center;
+
+    h4 {
+        font-family: var(--font-display);
+        font-size: 1rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: #fff;
+        line-height: 1.1;
+    }
+
+    p {
+        font-size: 0.78rem;
+        color: rgba(255, 255, 255, 0.88);
+        line-height: 1.55;
+    }
+
+    a {
+        font-family: var(--font-display);
+        font-size: 0.85rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: #fff;
+        text-decoration: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+        padding-bottom: 1px;
+        margin-top: 4px;
+        transition: border-color 0.2s;
+
+        &:hover {
+            border-color: #fff;
+        }
+    }
+}
+
+/* ─── REVIEWS ─── */
+.reviews-section {
+    padding: 72px 48px;
+}
+
+.reviews-carousel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 0;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    flex: 1;
+}
+
+.review-card {
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--teal);
+    padding: 24px 20px 20px;
+    background: #fff;
+}
+
+.review-quote {
+    font-family: Georgia, serif;
+    font-size: 3rem;
+    color: var(--teal);
+    opacity: 0.35;
+    line-height: 0.75;
+    margin-bottom: 12px;
+    display: block;
+    user-select: none;
+}
+
+.reviewer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.reviewer-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #b0b0b0;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.reviewer-avatar svg {
+    width: 100%;
+    height: 100%;
+}
+
+.reviewer-info strong {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.reviewer-info span {
+    font-size: 0.75rem;
+    color: var(--mid-grey);
+}
+
+.stars {
+    color: var(--star);
+    font-size: 1rem;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.review-text {
+    font-size: 0.8rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+.read-more {
+    font-size: 0.75rem;
+    color: var(--teal);
+    display: block;
+    margin-top: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.carousel-btn {
+    background: none;
+    border: none;
+    font-size: 1.6rem;
+    color: #bbb;
+    cursor: pointer;
+    padding: 0 8px;
+    flex-shrink: 0;
+}
+
+.carousel-btn:hover {
+    color: var(--teal);
+}
+
+/* ─── TOP SERVICES ─── */
+.services-section {
+    padding: 72px 48px;
+}
+
+.services-icons {
+    display: flex;
+    gap: 48px;
+    justify-content: space-around;
+    margin-bottom: 40px;
+}
+
+.service-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    max-width: 220px;
+    text-align: center;
+}
+
+.service-icon-wrap {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.service-icon-wrap svg {
+    width: 72px;
+    height: 72px;
+    fill: var(--dark);
+}
+
+.service-label {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--dark);
+    line-height: 1.4;
+}
+
+.service-desc {
+    font-size: 0.8rem;
+    color: #777;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.services-cta {
+    text-align: center;
+}
